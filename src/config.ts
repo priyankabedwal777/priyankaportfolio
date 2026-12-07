@@ -106,8 +106,12 @@ export const config = {
       image: "/images/projectsimg/kuexa1.png",
       description:
         "Responsive interfaces for salon management and appointment workflows, with REST API integration for appointments, invoices, payments, and staff activity, plus dashboards, filters, and CRUD operations.",
-      link: "https://kuexa.com/",
-      links: [{ label: "Kuexa Website", url: "https://kuexa.com/" }],
+      // link: "https://kuexa.com/",
+      // links: [{ label: "Kuexa Website", url: "https://kuexa.com/" }],
+      link: "https://operationui.kuexa.com/",
+      links: [
+        { label: "Kuexa Website", url: "https://operationui.kuexa.com/" },
+      ],
     },
     {
       id: 4,
@@ -117,11 +121,18 @@ export const config = {
       image: "/images/projectsimg/adminkuexa1.png",
       description:
         "Dashboard features for managing appointments, clients, services, products, and billing, with interactive Syncfusion DataGrids and charts, filtering, and Excel/PDF export for reporting.",
-      link: "https://admin.kuexa.com/#/dashboard",
+      // link: "https://admin.kuexa.com/#/dashboard",
+      // links: [
+      //   {
+      //     label: "Kuexa Admin Dashboard",
+      //     url: "https://admin.kuexa.com/#/dashboard",
+      //   },
+      // ],
+      link: "https://kuexa.mayanksoftwares.co/login",
       links: [
         {
           label: "Kuexa Admin Dashboard",
-          url: "https://admin.kuexa.com/#/dashboard",
+          url: "https://kuexa.mayanksoftwares.co/login",
         },
       ],
     },
