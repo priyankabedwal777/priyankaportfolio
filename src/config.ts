@@ -157,6 +157,102 @@ export const config = {
         },
       ],
     },
+    {
+      id: 7,
+      title: "GymBodyFlow",
+      category: "Gym Management / SaaS",
+      technologies: "Next.js, React.js, Dashboard UI, Analytics",
+      image: "/images/projectsimg/gymbodyflowsite.png",
+      description:
+        "A complete gym management platform for memberships, attendance, payments, staff roles, retention, campaigns, and financial analytics.",
+      link: "https://gymbodyflow.digitalbrandai.com/",
+      links: [
+        {
+          label: "GymBodyFlow",
+          url: "https://gymbodyflow.digitalbrandai.com/",
+        },
+      ],
+    },
+    {
+      id: 8,
+      title: "VenusCure",
+      category: "Healthcare / Web Platform",
+      technologies: "Next.js, React.js, Responsive UI",
+      image: "/images/projectsimg/vencure.png",
+      description:
+        "A healthcare and wellness platform presenting medical plans, home care, ambulance support, health records, appointments, and family benefits.",
+      link: "https://venuscure.vercel.app/",
+      links: [
+        {
+          label: "VenusCure",
+          url: "https://venuscure.vercel.app/",
+        },
+      ],
+    },
+    {
+      id: 9,
+      title: "LabCore Pathology Platform",
+      category: "Healthcare / Pathology SaaS",
+      technologies: "Next.js, Dashboard UI, Reports, Analytics",
+      image: "/images/projectsimg/labcore.png",
+      description:
+        "A multi-module pathology lab platform covering orders, report generation, patients, billing, inventory, messaging, and compliance workflows.",
+      link: "https://pathlab.digitalbrandai.com/",
+      links: [
+        {
+          label: "LabCore Pathology Platform",
+          url: "https://pathlab.digitalbrandai.com/",
+        },
+      ],
+    },
+    {
+      id: 10,
+      title: "Gravity Fitness Point",
+      category: "Fitness / Business Website",
+      technologies: "Next.js, React.js, Membership UI",
+      image: "/images/projectsimg/gravityfintnesspoint.png",
+      description:
+        "A fitness website showcasing gym programs, memberships, trainers, facilities, training services, and free-trial enquiries.",
+      link: "https://gravityfitnesspoint.vercel.app/",
+      links: [
+        {
+          label: "Gravity Fitness Point",
+          url: "https://gravityfitnesspoint.vercel.app/",
+        },
+      ],
+    },
+    {
+      id: 11,
+      title: "Store360 POS",
+      category: "Retail / SaaS",
+      technologies: "React.js, POS, Inventory, Analytics",
+      image: "/images/projectsimg/store360.png",
+      description:
+        "An AI-powered retail management system for POS billing, multi-store inventory, GST invoicing, staff access, and sales analytics.",
+      link: "https://shopstoremanage.vercel.app/",
+      links: [
+        {
+          label: "Store360 POS",
+          url: "https://shopstoremanage.vercel.app/",
+        },
+      ],
+    },
+    {
+      id: 12,
+      title: "Ashok Natural Farm",
+      category: "E-commerce / Natural Products",
+      technologies: "Next.js, React.js, E-commerce UI",
+      image: "/images/projectsimg/ashoknaturalfarm.png",
+      description:
+        "A farm-to-home e-commerce experience for natural farm products, with category browsing, product collections, and an integrated shop.",
+      link: "https://ashoknaturalfarm.com/",
+      links: [
+        {
+          label: "Ashok Natural Farm",
+          url: "https://ashoknaturalfarm.com/",
+        },
+      ],
+    },
   ],
   contact: {
     email: "priyankabedwal.work@gmail.com",
